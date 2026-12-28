@@ -36,6 +36,12 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--yellow);text-d
 .services h3{margin:20px 0 8px}
 .services p{max-width:56ch}
 
+.buildings{background:#eceeed}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:46ch;margin-top:16px}
+.buildings>div{display:grid;grid-template-columns:1fr 1fr;gap:32px 40px;margin-top:40px}
+.buildings article{border-top:4px solid var(--yellow);padding-top:20px}
+.buildings article p{margin-top:8px;max-width:56ch}
+
 .jobs{background:var(--dark);color:#d5dadc;display:grid;grid-template-columns:2fr 3fr;gap:32px 64px}
 .jobs h2,.jobs b{color:#fff}
 .jobs h2+p{margin-top:16px}
@@ -62,7 +68,7 @@ footer{background:var(--dark);color:#c3cacc;display:flex;flex-wrap:wrap;justify-
   .hero{min-height:min(88svh,680px)}
   .hero>img{object-position:80% 0}
   .hero::after{background:linear-gradient(0deg,rgb(15 19 20/.88) 25%,rgb(15 19 20/.08) 78%,rgb(15 19 20/.5))}
-  .services,.jobs,.about,.contact{grid-template-columns:minmax(0,1fr)}
+  .services,.buildings>div,.jobs,.about,.contact{grid-template-columns:minmax(0,1fr)}
   .services{gap:40px;margin-top:30px}
   .about img{aspect-ratio:1}
   .contact img{height:auto}
