@@ -44,6 +44,9 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--yellow);text-d
 .buildings>div{display:grid;grid-template-columns:1fr 1fr;gap:32px 40px;margin-top:40px}
 .buildings article{border-top:4px solid var(--yellow);padding-top:20px}
 .buildings article p{margin-top:8px;max-width:56ch}
+.buildings ul{margin-top:10px;padding-left:20px}
+.buildings li{padding:3px 0}
+.buildings li::marker{color:#b87a00}
 
 .jobs{background:var(--dark);color:#d5dadc;display:grid;grid-template-columns:2fr 3fr;gap:32px 64px}
 .jobs h2,.jobs b{color:#fff}
