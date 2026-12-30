@@ -1,4 +1,4 @@
-# Ing. Norbert Molnár, geodet
+# Molnar Geodesy
 
 Static website, plain HTML and CSS: https://dmnrdr.github.io/norbert-molnar-geodet/
 
